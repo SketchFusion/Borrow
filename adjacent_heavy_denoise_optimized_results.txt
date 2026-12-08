@@ -1,0 +1,51 @@
+Optimized Adjacent Heavy Flow Denoise Experiment Results
+======================================================
+
+Experimental Parameters:
+  Memory: 200 KB, Arrays: 4
+  Number of Packets: 5000000
+
+Original Borrow Results:
+  Total ARE: 7.1069
+  Top-20 Heavy Flow ARE: 0.4175
+
+Borrow with Denoise Results:
+  Theta = 2.0000:
+    Total ARE: 6.2203 (Improvement: 12.47%)
+    Top-20 Heavy Flow ARE: 0.41 (Improvement: 1.32%)
+  Theta = 2.50:
+    Total ARE: 6.5014 (Improvement: 8.52%)
+    Top-20 Heavy Flow ARE: 0.36 (Improvement: 14.53%)
+  Theta = 3.00:
+    Total ARE: 6.6998 (Improvement: 5.73%)
+    Top-20 Heavy Flow ARE: 0.43 (Improvement: -2.32%)
+  Theta = 3.50:
+    Total ARE: 6.8077 (Improvement: 4.21%)
+    Top-20 Heavy Flow ARE: 0.42 (Improvement: -0.65%)
+  Theta = 4.00:
+    Total ARE: 6.8903 (Improvement: 3.05%)
+    Top-20 Heavy Flow ARE: 0.48 (Improvement: -15.89%)
+  Theta = 4.50:
+    Total ARE: 6.9382 (Improvement: 2.37%)
+    Top-20 Heavy Flow ARE: 0.42 (Improvement: -0.12%)
+  Theta = 5.00:
+    Total ARE: 6.9775 (Improvement: 1.82%)
+    Top-20 Heavy Flow ARE: 0.45 (Improvement: -7.29%)
+  Theta = 5.50:
+    Total ARE: 7.0023 (Improvement: 1.47%)
+    Top-20 Heavy Flow ARE: 0.34 (Improvement: 17.38%)
+  Theta = 6.00:
+    Total ARE: 7.0249 (Improvement: 1.15%)
+    Top-20 Heavy Flow ARE: 0.39 (Improvement: 7.64%)
+  Theta = 7.00:
+    Total ARE: 7.0485 (Improvement: 0.82%)
+    Top-20 Heavy Flow ARE: 0.43 (Improvement: -2.42%)
+  Theta = 8.00:
+    Total ARE: 7.0649 (Improvement: 0.59%)
+    Top-20 Heavy Flow ARE: 0.40 (Improvement: 4.40%)
+
+Experiment Summary:
+  Best Theta: 5.50
+  Maximum Heavy Flow Improvement: 17.38%
+
+Experiment complete!

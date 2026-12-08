@@ -1,0 +1,42 @@
+Adjacent Heavy Flow Denoise (Avg over 5 runs)
+Theta=5
+
+Top 10 Flows:
+  [1] Count: 104166
+  [2] Count: 98609
+  [3] Count: 44943
+  [4] Count: 31935
+  [5] Count: 22594
+  [6] Count: 22223
+  [7] Count: 21201
+  [8] Count: 17449
+  [9] Count: 15671
+  [10] Count: 13986
+
+Memory: 200 KB
+  Avg Original: 0.532152
+  Avg Denoise:  0.560446
+  Improvement:  -5.3168%
+
+Memory: 400 KB
+  Avg Original: 0.520199
+  Avg Denoise:  0.565592
+  Improvement:  -8.72607%
+
+Memory: 600 KB
+  Avg Original: 0.533254
+  Avg Denoise:  0.545965
+  Improvement:  -2.38376%
+
+Memory: 800 KB
+  Avg Original: 0.584651
+  Avg Denoise:  0.588455
+  Improvement:  -0.650716%
+
+Memory: 1000 KB
+  Avg Original: 0.449375
+  Avg Denoise:  0.448481
+  Improvement:  0.199115%
+
+
+Experiment complete!

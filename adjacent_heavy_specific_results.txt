@@ -1,0 +1,49 @@
+Adjacent Heavy Flow Denoise Experiment Results - Theta=5
+====================================================================
+
+Experimental Parameters:
+  Theta: 5
+  Arrays: 4
+  Number of Packets: 5000000
+
+Top 10 Heavy Flows:
+  [1] Count: 104166
+  [2] Count: 98609
+  [3] Count: 44943
+  [4] Count: 31935
+  [5] Count: 22594
+  [6] Count: 22223
+  [7] Count: 21201
+  [8] Count: 17449
+  [9] Count: 15671
+  [10] Count: 13986
+
+=== Results by Memory Size (KB) ===
+
+Memory: 200 KB
+  Original Top-10 ARE: 0.492264
+  Denoise  Top-10 ARE: 0.52229
+  Improvement: -6.09966%
+
+Memory: 400 KB
+  Original Top-10 ARE: 0.603255
+  Denoise  Top-10 ARE: 0.54597
+  Improvement: 9.49597%
+
+Memory: 600 KB
+  Original Top-10 ARE: 0.543543
+  Denoise  Top-10 ARE: 0.449228
+  Improvement: 17.352%
+
+Memory: 800 KB
+  Original Top-10 ARE: 0.574929
+  Denoise  Top-10 ARE: 0.596278
+  Improvement: -3.71322%
+
+Memory: 1000 KB
+  Original Top-10 ARE: 0.420861
+  Denoise  Top-10 ARE: 0.500369
+  Improvement: -18.892%
+
+
+Experiment complete!

@@ -1,0 +1,25 @@
+Adjacent Heavy Flow Denoise Experiment Results
+===========================================
+
+Original Borrow Results:
+  Total ARE: 0.612072
+  Heavy Flow ARE: 0.723668
+
+Borrow with Denoise Results:
+  Theta = 3:
+    Total ARE: 0.612252 (Improvement: -0.0294228%)
+    Heavy Flow ARE: 0.724499 (Improvement: -0.114823%)
+  Theta = 4:
+    Total ARE: 0.61317 (Improvement: -0.179463%)
+    Heavy Flow ARE: 0.744989 (Improvement: -2.94627%)
+  Theta = 5:
+    Total ARE: 0.612785 (Improvement: -0.116486%)
+    Heavy Flow ARE: 0.767512 (Improvement: -6.05857%)
+  Theta = 6:
+    Total ARE: 0.613385 (Improvement: -0.214603%)
+    Heavy Flow ARE: 0.721659 (Improvement: 0.277603%)
+  Theta = 7:
+    Total ARE: 0.612571 (Improvement: -0.0816092%)
+    Heavy Flow ARE: 0.730647 (Improvement: -0.964357%)
+
+Experiment complete!
