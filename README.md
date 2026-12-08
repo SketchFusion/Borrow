@@ -1,6 +1,6 @@
 # Borrow 实验代码
 
-论文 *Bit-Borrowing and Denoising Framework for Non-uniform Flow Estimation*（IEEE TON，稿件号 TNET-2026-00215.R1）配套的 C++ 实验工程：在低位宽计数器上通过「借位」扩展计数范围，并用相邻计数器估计噪声实现去噪查询，在 CM / CU / Count sketch 与 VI-CBF 上与多种基线对比。
+论文 *Bit-Borrowing and Denoising Framework for Non-uniform Flow Estimation*  配套的 C++ 实验工程：在低位宽计数器上通过「借位」扩展计数范围，并用相邻计数器估计噪声实现去噪查询，在 CM / CU / Count sketch 与 VI-CBF 上与多种基线对比。
 
 工程是 **header-only** 的：算法全部定义在 `.h` 中，`.cpp` 只是实验驱动；没有 CMake / Makefile，靠 VS Code 任务或命令行逐个编译。
 
