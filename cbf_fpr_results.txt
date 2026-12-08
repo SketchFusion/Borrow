@@ -1,0 +1,21 @@
+False-positive rate (membership) before/after denoise, theta=5
+FPR = fraction of 200000 never-inserted keys judged present.
+  before = raw estimate != 0 ;  after = estimate > theta*noise_floor.
+Data: caida18.dat first 250000 packets, LOOP_NUM=5.
+
+Memory(KB)	Method	FPR_before	FPR_after
+200	CBF	0.790589	0.171084
+200	SSVS	0.37793	0.18491
+200	Tailored	0.00105	0.00105
+400	CBF	0.172315	0.144435
+400	SSVS	0.246845	0.19007
+400	Tailored	0.00012	0.00012
+600	CBF	0.03016	0.02949
+600	SSVS	0.16	0.1438
+600	Tailored	3.5e-05	3.5e-05
+800	CBF	0.008855	0.008845
+800	SSVS	0.10728	0.10154
+800	Tailored	3e-05	3e-05
+1000	CBF	0.005645	0.005645
+1000	SSVS	0.07647	0.074215
+1000	Tailored	2.5e-05	2.5e-05

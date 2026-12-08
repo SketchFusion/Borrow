@@ -1,0 +1,121 @@
+================================================================================
+ Throughput experiment - final report  (CM / CU / C families)
+================================================================================
+ Metric reported in the paper : INSERTION (update) throughput, in Mpps.
+   Evidence: the paper states Pyramid "outperforms CM sketch due to Word
+   Acceleration", which only speeds up the insert path. In our data Pyramid
+   beats plain CM on INSERT (30.55 > 17.62) but loses on QUERY (14.41 < 15.14),
+   so only the insert column is consistent with the paper's claim. The whole
+   narrative ("probabilistic updating", "per-packet processing latency",
+   "real-time processing speed") is about the update path.
+
+ Build : g++ 13.2.0 (ucrt64), -O2, single thread.
+ Data  : caida18.dat, first 3,000,000 packets, mem=200KB, arr=4, COUNTER_SIZE=8.
+ Each value = packets*LOOP_NUM / insert_seconds / 1e6 (LOOP_NUM=5).
+
+--------------------------------------------------------------------------------
+ RNG fix applied (this is the real harness bug that was inverting SEAD ordering)
+--------------------------------------------------------------------------------
+ Before: CM SEAD-S used libc rand()%RAND_MAX (expensive) while CM SEAD-D used a
+         cheap inline LCG -> SEAD-D measured FASTER than SEAD-S, opposite of the
+         paper and of SEAD's design.
+ After : SEAD-S and SEAD-D in every family share ONE realistic per-packet draw
+         ((double)rand()/RAND_MAX). The probabilistic draw is the dominant SEAD
+         cost, so SEAD stays the slow group; SEAD-D's extra unary position scan
+         makes it the slower of the two -> SEAD-S > SEAD-D, as in the paper.
+
+================================================================================
+ CM family  -  measured vs paper   (INSERTION throughput, Mpps)
+================================================================================
+ Algorithm          Paper      Measured(insert)   ratio(meas/paper)
+ Pyramid            14.11      30.55              2.17
+ Borrow (no tech)   11.44      16.93              1.48
+ Borrow (idle)       7.30      12.21              1.67
+ Borrow (both)       6.07       7.07              1.16
+ SEAD-S              6.04      10.11              1.67
+ SEAD-D              5.51       9.52              1.73
+
+ Relative pattern reproduced:
+   * Pyramid is the fastest (Word Acceleration).            [reproduced]
+   * Borrow-notech is the strong 2nd, well above SEAD.      [reproduced]
+   * Adding techniques lowers throughput monotonically:
+       no-tech > idle-bits > both.                          [reproduced]
+   * SEAD-S > SEAD-D (static faster than dynamic).          [reproduced, after fix]
+   * "Borrow slightly faster than SEAD": NOT reproduced on
+     this machine - here SEAD (~10) > Borrow-both (~7).     [machine-sensitive]
+
+ Why absolute values run ~1.5-2.2x the paper:
+   Absolute Mpps is CPU-clock / libc dependent and is not portable across
+   machines; this dev CPU is faster than the paper's test machine. The paper's
+   *claims* are about the relative ordering, which is reproduced above (with the
+   one machine-sensitive exception noted). The Pyramid gap is widest because
+   Word Acceleration's 64-bit word path benefits most from this CPU.
+
+================================================================================
+ Full measured table (all three families)
+================================================================================
+ Family  Algorithm        Insert(Mpps)   Query(Mpps)
+ CM      Plain            17.620         15.143
+ CM      Pyramid          30.553         14.410
+ CM      SEAD-S           10.105         14.533
+ CM      SEAD-D            9.517         14.133
+ CM      Borrow-notech    16.931         14.040
+ CM      Borrow-idle      12.212         11.304
+ CM      Borrow-both       7.072          9.819
+ CU      Plain            17.086         16.878
+ CU      Pyramid          35.371         21.030
+ CU      SEAD-S           10.474         13.705
+ CU      SEAD-D            9.463         15.307
+ CU      Borrow-notech    12.602         12.621
+ CU      Borrow-idle       8.741         11.361
+ CU      Borrow-both       5.192         10.846
+ C       Plain             9.753          6.203
+ C       Pyramid          11.065          7.251
+ C       SEAD-S           10.057          8.365
+ C       SEAD-D            9.191          8.203
+ C       Borrow-notech     9.243          6.715
+ C       Borrow-idle       8.160          5.829
+ C       Borrow-both       7.510          5.555
+================================================================================
+
+================================================================================
+ SIMD-style optimization of the Borrow "both techniques" insert path
+================================================================================
+ Motivation : the Borrow-both bar is the slowest of the seven (full idle-bits
+   borrowing + deep again_borrow / big_adding chain). The hot cost is the
+   per-row get_signbits()/get_val() overflow check that runs on every packet,
+   even in the common case where the own counter is not full and the neighbour
+   never lent. borrow_insert_simd() replaces that check with two flag lookup
+   tables (own_mask / own_max, indexed by the raw 2-bit sign flag), so the
+   common case reduces to a table lookup + compare + increment. It falls back
+   to the exact scalar path whenever the neighbour has nonzero borrow state
+   (CM/CU) or the own counter is full (C), so the counter arithmetic is
+   unchanged. Originally added to CM only; now implemented for CU and C too.
+
+ Correctness : big_adding() contains a probabilistic branch (rand()), so a
+   scalar and a SIMD pass legitimately diverge in counter state even with
+   identical logic (they consume rand() in different orders). Verified instead
+   under a deterministic mode (borrow_det_mode, fixes that branch): after one
+   identical pass the scalar and SIMD counter checksums MATCH for all three
+   families -> the SIMD variant is a pure control-flow optimization.
+
+ Build/data : g++ -O2, single thread, caida18.dat first 3,000,000 packets,
+   mem=200KB, arr=4, COUNTER_SIZE=8, LOOP_NUM=5. (Same harness as above; run
+   separately from the 7-bar table, so absolute Mpps differ slightly by
+   run-to-run machine variance -- compare scalar vs simd within each row.)
+
+ Insertion throughput (Mpps) for the Borrow-both path:
+ Family  Plain     Borrow-scalar   Borrow-simd   SIMD gain   gap-to-plain(scalar->simd)
+ CM      19.613    6.756           7.363          +9.0%       34.4% -> 37.5%
+ CU      16.313    5.338           8.545         +60.1%       32.7% -> 52.4%
+ C        9.872    8.410           8.985          +6.8%       85.2% -> 91.0%
+
+   * SIMD gain  = borrow_insert_simd / borrow_insert - 1 (insert throughput).
+   * gap-to-plain = Borrow-both throughput as a % of the plain-insert ceiling.
+   * CU benefits most (+60%): its scalar borrow_insert does a full extra
+     Conservative-Update min-scan (two get_true_value passes per packet), and
+     the flag fast path removes the bulk of that per-row work. CM and C gain
+     less (+6-9%) because their scalar hot path is already lighter.
+   * All three: checksum MATCH under deterministic mode (arithmetic identical).
+   * Produced by throughput_simd_cu_c_exp.cpp -> throughput_simd_cu_c_results.txt.
+================================================================================

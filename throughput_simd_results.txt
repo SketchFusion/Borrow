@@ -1,0 +1,7 @@
+Algorithm	Throughput(Mpps)
+Plain_CM	19.600
+BORROW_scalar	6.859
+BORROW_simd	12.500
+
+Improvement (simd vs scalar): 82.24%
+Gap to plain CM closed: scalar=35.00%  simd=63.78%

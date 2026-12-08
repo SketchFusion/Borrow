@@ -1,0 +1,17 @@
+SIMD-vs-scalar Borrow insert throughput (Mpps), full non-SIMD ladder + SIMD
+Build: g++ -O2, single thread. Data: caida18.dat first 3000000 packets, mem=200KB, arr=4, COUNTER_SIZE=8, LOOP_NUM=5.
+
+Fam Plain       Borrow-notech  Borrow-idle  Borrow-both  Borrow-simd  SIMD-gain   gap-closed          checksum
+CM  18.857      16.074         12.147       6.929        7.371        6.4%        36.7%->39.1%        MATCH
+CU  15.887      13.422         9.116        5.411        8.370        54.7%       34.1%->52.7%        MATCH
+C   9.837       9.375          8.406        8.527        8.923        4.6%        86.7%->90.7%        MATCH
+
+Notes:
+ * notech = borrow_insert_notech (own counter only, saturate on overflow).
+ * idle   = borrow_insert_idle   (+ single-level idle-bits borrowing).
+ * both   = borrow_insert        (idle-bits + deep again_borrow, scalar).
+ * simd   = borrow_insert_simd   (SIMD control-flow of the "both" path).
+ * SIMD gain  = borrow_insert_simd / borrow_insert - 1 (insert throughput).
+ * gap closed = borrow throughput as % of plain insert (both -> simd).
+ * checksum   = scalar "both" and SIMD counter arrays identical after one pass
+                (SIMD is a control-flow optimization, arithmetic unchanged).

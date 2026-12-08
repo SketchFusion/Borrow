@@ -1,0 +1,15 @@
+Borrow Flag Statistics
+=======================
+Total counters: 51200
+
+Flags (binary code format):
+00 (sign bits = 0): 47361 (92.502%)
+01 (sign bits = 1): 3453 (6.74414%)
+11 (sign bits = 3): 374 (0.730469%)
+10 (sign bits = 6): 12 (0.0234375%)
+
+Meaning: 
+  00: No borrow, full bits for counting
+  01: 1 borrow bit, 1 bit for borrow value
+  11: 2 borrow bits, 2 bits for borrow value
+  10: 3 borrow bits, 3 bits for borrow value (high bits)

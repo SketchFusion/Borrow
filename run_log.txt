@@ -1,0 +1,563 @@
+Starting theta experiment...
+
+>>> Running Experiment: Theta=3, Algorithm=BORROW (ID=8)
+Running Sketch ID: 8 with memory: 200KB, Theta: 3
+Successfully opened data file.
+Loop 0: Data loaded (3000000 packets).
+[DBG] m=0 insert done, starting query (194874 flows)
+[DBG] m=0 query done, ele_flow_num=1949
+Loop 1: Data loaded (3000000 packets).
+[DBG] m=1 insert done, starting query (194874 flows)
+[DBG] m=1 query done, ele_flow_num=1949
+Loop 2: Data loaded (3000000 packets).
+[DBG] m=2 insert done, starting query (194874 flows)
+[DBG] m=2 query done, ele_flow_num=1949
+Loop 3: Data loaded (3000000 packets).
+[DBG] m=3 insert done, starting query (194874 flows)
+[DBG] m=3 query done, ele_flow_num=1949
+Loop 4: Data loaded (3000000 packets).
+[DBG] m=4 insert done, starting query (194874 flows)
+[DBG] m=4 query done, ele_flow_num=1949
+[DBG] A: fclose
+[DBG] B: averaging
+[DBG] C: sigma loop
+[DBG] D: sigma sqrt
+[DBG] E: skipping stats_borrow_flags
+[DBG] F: printf throughput
+[DBG] G: done
+Finished Theta=3, Algorithm=BORROW
+
+>>> Running Experiment: Theta=3, Algorithm=Pyramid (ID=10)
+Running Sketch ID: 10 with memory: 200KB, Theta: 3
+Successfully opened data file.
+Loop 0: Data loaded (3000000 packets).
+[DBG] m=0 insert done, starting query (194874 flows)
+[DBG] m=0 query done, ele_flow_num=1949
+Loop 1: Data loaded (3000000 packets).
+[DBG] m=1 insert done, starting query (194874 flows)
+[DBG] m=1 query done, ele_flow_num=1949
+Loop 2: Data loaded (3000000 packets).
+[DBG] m=2 insert done, starting query (194874 flows)
+[DBG] m=2 query done, ele_flow_num=1949
+Loop 3: Data loaded (3000000 packets).
+[DBG] m=3 insert done, starting query (194874 flows)
+[DBG] m=3 query done, ele_flow_num=1949
+Loop 4: Data loaded (3000000 packets).
+[DBG] m=4 insert done, starting query (194874 flows)
+[DBG] m=4 query done, ele_flow_num=1949
+[DBG] A: fclose
+[DBG] B: averaging
+[DBG] C: sigma loop
+[DBG] D: sigma sqrt
+[DBG] E: skipping stats_borrow_flags
+[DBG] F: printf throughput
+[DBG] G: done
+Finished Theta=3, Algorithm=Pyramid
+
+>>> Running Experiment: Theta=3, Algorithm=SEAD (ID=11)
+Running Sketch ID: 11 with memory: 200KB, Theta: 3
+Successfully opened data file.
+Loop 0: Data loaded (3000000 packets).
+[DBG] m=0 insert done, starting query (194874 flows)
+[DBG] m=0 query done, ele_flow_num=1949
+Loop 1: Data loaded (3000000 packets).
+[DBG] m=1 insert done, starting query (194874 flows)
+[DBG] m=1 query done, ele_flow_num=1949
+Loop 2: Data loaded (3000000 packets).
+[DBG] m=2 insert done, starting query (194874 flows)
+[DBG] m=2 query done, ele_flow_num=1949
+Loop 3: Data loaded (3000000 packets).
+[DBG] m=3 insert done, starting query (194874 flows)
+[DBG] m=3 query done, ele_flow_num=1949
+Loop 4: Data loaded (3000000 packets).
+[DBG] m=4 insert done, starting query (194874 flows)
+[DBG] m=4 query done, ele_flow_num=1949
+[DBG] A: fclose
+[DBG] B: averaging
+[DBG] C: sigma loop
+[DBG] D: sigma sqrt
+[DBG] E: skipping stats_borrow_flags
+[DBG] F: printf throughput
+[DBG] G: done
+Finished Theta=3, Algorithm=SEAD
+
+>>> Running Experiment: Theta=3, Algorithm=Tailored (ID=14)
+Running Sketch ID: 14 with memory: 200KB, Theta: 3
+Successfully opened data file.
+Loop 0: Data loaded (3000000 packets).
+[DBG] m=0 insert done, starting query (194874 flows)
+[DBG] m=0 query done, ele_flow_num=1949
+Loop 1: Data loaded (3000000 packets).
+[DBG] m=1 insert done, starting query (194874 flows)
+[DBG] m=1 query done, ele_flow_num=1949
+Loop 2: Data loaded (3000000 packets).
+[DBG] m=2 insert done, starting query (194874 flows)
+[DBG] m=2 query done, ele_flow_num=1949
+Loop 3: Data loaded (3000000 packets).
+[DBG] m=3 insert done, starting query (194874 flows)
+[DBG] m=3 query done, ele_flow_num=1949
+Loop 4: Data loaded (3000000 packets).
+[DBG] m=4 insert done, starting query (194874 flows)
+[DBG] m=4 query done, ele_flow_num=1949
+[DBG] A: fclose
+[DBG] B: averaging
+[DBG] C: sigma loop
+[DBG] D: sigma sqrt
+[DBG] E: skipping stats_borrow_flags
+[DBG] F: printf throughput
+[DBG] G: done
+Finished Theta=3, Algorithm=Tailored
+
+>>> Running Experiment: Theta=3, Algorithm=SSVS (ID=15)
+Running Sketch ID: 15 with memory: 200KB, Theta: 3
+Successfully opened data file.
+Loop 0: Data loaded (3000000 packets).
+[DBG] m=0 insert done, starting query (194874 flows)
+[DBG] m=0 query done, ele_flow_num=1949
+Loop 1: Data loaded (3000000 packets).
+[DBG] m=1 insert done, starting query (194874 flows)
+[DBG] m=1 query done, ele_flow_num=1949
+Loop 2: Data loaded (3000000 packets).
+[DBG] m=2 insert done, starting query (194874 flows)
+[DBG] m=2 query done, ele_flow_num=1949
+Loop 3: Data loaded (3000000 packets).
+[DBG] m=3 insert done, starting query (194874 flows)
+[DBG] m=3 query done, ele_flow_num=1949
+Loop 4: Data loaded (3000000 packets).
+[DBG] m=4 insert done, starting query (194874 flows)
+[DBG] m=4 query done, ele_flow_num=1949
+[DBG] A: fclose
+[DBG] B: averaging
+[DBG] C: sigma loop
+[DBG] D: sigma sqrt
+[DBG] E: skipping stats_borrow_flags
+[DBG] F: printf throughput
+[DBG] G: done
+Finished Theta=3, Algorithm=SSVS
+
+>>> Running Experiment: Theta=5, Algorithm=BORROW (ID=8)
+Running Sketch ID: 8 with memory: 200KB, Theta: 5
+Successfully opened data file.
+Loop 0: Data loaded (3000000 packets).
+[DBG] m=0 insert done, starting query (194874 flows)
+[DBG] m=0 query done, ele_flow_num=1949
+Loop 1: Data loaded (3000000 packets).
+[DBG] m=1 insert done, starting query (194874 flows)
+[DBG] m=1 query done, ele_flow_num=1949
+Loop 2: Data loaded (3000000 packets).
+[DBG] m=2 insert done, starting query (194874 flows)
+[DBG] m=2 query done, ele_flow_num=1949
+Loop 3: Data loaded (3000000 packets).
+[DBG] m=3 insert done, starting query (194874 flows)
+[DBG] m=3 query done, ele_flow_num=1949
+Loop 4: Data loaded (3000000 packets).
+[DBG] m=4 insert done, starting query (194874 flows)
+[DBG] m=4 query done, ele_flow_num=1949
+[DBG] A: fclose
+[DBG] B: averaging
+[DBG] C: sigma loop
+[DBG] D: sigma sqrt
+[DBG] E: skipping stats_borrow_flags
+[DBG] F: printf throughput
+[DBG] G: done
+Finished Theta=5, Algorithm=BORROW
+
+>>> Running Experiment: Theta=5, Algorithm=Pyramid (ID=10)
+Running Sketch ID: 10 with memory: 200KB, Theta: 5
+Successfully opened data file.
+Loop 0: Data loaded (3000000 packets).
+[DBG] m=0 insert done, starting query (194874 flows)
+[DBG] m=0 query done, ele_flow_num=1949
+Loop 1: Data loaded (3000000 packets).
+[DBG] m=1 insert done, starting query (194874 flows)
+[DBG] m=1 query done, ele_flow_num=1949
+Loop 2: Data loaded (3000000 packets).
+[DBG] m=2 insert done, starting query (194874 flows)
+[DBG] m=2 query done, ele_flow_num=1949
+Loop 3: Data loaded (3000000 packets).
+[DBG] m=3 insert done, starting query (194874 flows)
+[DBG] m=3 query done, ele_flow_num=1949
+Loop 4: Data loaded (3000000 packets).
+[DBG] m=4 insert done, starting query (194874 flows)
+[DBG] m=4 query done, ele_flow_num=1949
+[DBG] A: fclose
+[DBG] B: averaging
+[DBG] C: sigma loop
+[DBG] D: sigma sqrt
+[DBG] E: skipping stats_borrow_flags
+[DBG] F: printf throughput
+[DBG] G: done
+Finished Theta=5, Algorithm=Pyramid
+
+>>> Running Experiment: Theta=5, Algorithm=SEAD (ID=11)
+Running Sketch ID: 11 with memory: 200KB, Theta: 5
+Successfully opened data file.
+Loop 0: Data loaded (3000000 packets).
+[DBG] m=0 insert done, starting query (194874 flows)
+[DBG] m=0 query done, ele_flow_num=1949
+Loop 1: Data loaded (3000000 packets).
+[DBG] m=1 insert done, starting query (194874 flows)
+[DBG] m=1 query done, ele_flow_num=1949
+Loop 2: Data loaded (3000000 packets).
+[DBG] m=2 insert done, starting query (194874 flows)
+[DBG] m=2 query done, ele_flow_num=1949
+Loop 3: Data loaded (3000000 packets).
+[DBG] m=3 insert done, starting query (194874 flows)
+[DBG] m=3 query done, ele_flow_num=1949
+Loop 4: Data loaded (3000000 packets).
+[DBG] m=4 insert done, starting query (194874 flows)
+[DBG] m=4 query done, ele_flow_num=1949
+[DBG] A: fclose
+[DBG] B: averaging
+[DBG] C: sigma loop
+[DBG] D: sigma sqrt
+[DBG] E: skipping stats_borrow_flags
+[DBG] F: printf throughput
+[DBG] G: done
+Finished Theta=5, Algorithm=SEAD
+
+>>> Running Experiment: Theta=5, Algorithm=Tailored (ID=14)
+Running Sketch ID: 14 with memory: 200KB, Theta: 5
+Successfully opened data file.
+Loop 0: Data loaded (3000000 packets).
+[DBG] m=0 insert done, starting query (194874 flows)
+[DBG] m=0 query done, ele_flow_num=1949
+Loop 1: Data loaded (3000000 packets).
+[DBG] m=1 insert done, starting query (194874 flows)
+[DBG] m=1 query done, ele_flow_num=1949
+Loop 2: Data loaded (3000000 packets).
+[DBG] m=2 insert done, starting query (194874 flows)
+[DBG] m=2 query done, ele_flow_num=1949
+Loop 3: Data loaded (3000000 packets).
+[DBG] m=3 insert done, starting query (194874 flows)
+[DBG] m=3 query done, ele_flow_num=1949
+Loop 4: Data loaded (3000000 packets).
+[DBG] m=4 insert done, starting query (194874 flows)
+[DBG] m=4 query done, ele_flow_num=1949
+[DBG] A: fclose
+[DBG] B: averaging
+[DBG] C: sigma loop
+[DBG] D: sigma sqrt
+[DBG] E: skipping stats_borrow_flags
+[DBG] F: printf throughput
+[DBG] G: done
+Finished Theta=5, Algorithm=Tailored
+
+>>> Running Experiment: Theta=5, Algorithm=SSVS (ID=15)
+Running Sketch ID: 15 with memory: 200KB, Theta: 5
+Successfully opened data file.
+Loop 0: Data loaded (3000000 packets).
+[DBG] m=0 insert done, starting query (194874 flows)
+[DBG] m=0 query done, ele_flow_num=1949
+Loop 1: Data loaded (3000000 packets).
+[DBG] m=1 insert done, starting query (194874 flows)
+[DBG] m=1 query done, ele_flow_num=1949
+Loop 2: Data loaded (3000000 packets).
+[DBG] m=2 insert done, starting query (194874 flows)
+[DBG] m=2 query done, ele_flow_num=1949
+Loop 3: Data loaded (3000000 packets).
+[DBG] m=3 insert done, starting query (194874 flows)
+[DBG] m=3 query done, ele_flow_num=1949
+Loop 4: Data loaded (3000000 packets).
+[DBG] m=4 insert done, starting query (194874 flows)
+[DBG] m=4 query done, ele_flow_num=1949
+[DBG] A: fclose
+[DBG] B: averaging
+[DBG] C: sigma loop
+[DBG] D: sigma sqrt
+[DBG] E: skipping stats_borrow_flags
+[DBG] F: printf throughput
+[DBG] G: done
+Finished Theta=5, Algorithm=SSVS
+
+>>> Running Experiment: Theta=7, Algorithm=BORROW (ID=8)
+Running Sketch ID: 8 with memory: 200KB, Theta: 7
+Successfully opened data file.
+Loop 0: Data loaded (3000000 packets).
+[DBG] m=0 insert done, starting query (194874 flows)
+[DBG] m=0 query done, ele_flow_num=1949
+Loop 1: Data loaded (3000000 packets).
+[DBG] m=1 insert done, starting query (194874 flows)
+[DBG] m=1 query done, ele_flow_num=1949
+Loop 2: Data loaded (3000000 packets).
+[DBG] m=2 insert done, starting query (194874 flows)
+[DBG] m=2 query done, ele_flow_num=1949
+Loop 3: Data loaded (3000000 packets).
+[DBG] m=3 insert done, starting query (194874 flows)
+[DBG] m=3 query done, ele_flow_num=1949
+Loop 4: Data loaded (3000000 packets).
+[DBG] m=4 insert done, starting query (194874 flows)
+[DBG] m=4 query done, ele_flow_num=1949
+[DBG] A: fclose
+[DBG] B: averaging
+[DBG] C: sigma loop
+[DBG] D: sigma sqrt
+[DBG] E: skipping stats_borrow_flags
+[DBG] F: printf throughput
+[DBG] G: done
+Finished Theta=7, Algorithm=BORROW
+
+>>> Running Experiment: Theta=7, Algorithm=Pyramid (ID=10)
+Running Sketch ID: 10 with memory: 200KB, Theta: 7
+Successfully opened data file.
+Loop 0: Data loaded (3000000 packets).
+[DBG] m=0 insert done, starting query (194874 flows)
+[DBG] m=0 query done, ele_flow_num=1949
+Loop 1: Data loaded (3000000 packets).
+[DBG] m=1 insert done, starting query (194874 flows)
+[DBG] m=1 query done, ele_flow_num=1949
+Loop 2: Data loaded (3000000 packets).
+[DBG] m=2 insert done, starting query (194874 flows)
+[DBG] m=2 query done, ele_flow_num=1949
+Loop 3: Data loaded (3000000 packets).
+[DBG] m=3 insert done, starting query (194874 flows)
+[DBG] m=3 query done, ele_flow_num=1949
+Loop 4: Data loaded (3000000 packets).
+[DBG] m=4 insert done, starting query (194874 flows)
+[DBG] m=4 query done, ele_flow_num=1949
+[DBG] A: fclose
+[DBG] B: averaging
+[DBG] C: sigma loop
+[DBG] D: sigma sqrt
+[DBG] E: skipping stats_borrow_flags
+[DBG] F: printf throughput
+[DBG] G: done
+Finished Theta=7, Algorithm=Pyramid
+
+>>> Running Experiment: Theta=7, Algorithm=SEAD (ID=11)
+Running Sketch ID: 11 with memory: 200KB, Theta: 7
+Successfully opened data file.
+Loop 0: Data loaded (3000000 packets).
+[DBG] m=0 insert done, starting query (194874 flows)
+[DBG] m=0 query done, ele_flow_num=1949
+Loop 1: Data loaded (3000000 packets).
+[DBG] m=1 insert done, starting query (194874 flows)
+[DBG] m=1 query done, ele_flow_num=1949
+Loop 2: Data loaded (3000000 packets).
+[DBG] m=2 insert done, starting query (194874 flows)
+[DBG] m=2 query done, ele_flow_num=1949
+Loop 3: Data loaded (3000000 packets).
+[DBG] m=3 insert done, starting query (194874 flows)
+[DBG] m=3 query done, ele_flow_num=1949
+Loop 4: Data loaded (3000000 packets).
+[DBG] m=4 insert done, starting query (194874 flows)
+[DBG] m=4 query done, ele_flow_num=1949
+[DBG] A: fclose
+[DBG] B: averaging
+[DBG] C: sigma loop
+[DBG] D: sigma sqrt
+[DBG] E: skipping stats_borrow_flags
+[DBG] F: printf throughput
+[DBG] G: done
+Finished Theta=7, Algorithm=SEAD
+
+>>> Running Experiment: Theta=7, Algorithm=Tailored (ID=14)
+Running Sketch ID: 14 with memory: 200KB, Theta: 7
+Successfully opened data file.
+Loop 0: Data loaded (3000000 packets).
+[DBG] m=0 insert done, starting query (194874 flows)
+[DBG] m=0 query done, ele_flow_num=1949
+Loop 1: Data loaded (3000000 packets).
+[DBG] m=1 insert done, starting query (194874 flows)
+[DBG] m=1 query done, ele_flow_num=1949
+Loop 2: Data loaded (3000000 packets).
+[DBG] m=2 insert done, starting query (194874 flows)
+[DBG] m=2 query done, ele_flow_num=1949
+Loop 3: Data loaded (3000000 packets).
+[DBG] m=3 insert done, starting query (194874 flows)
+[DBG] m=3 query done, ele_flow_num=1949
+Loop 4: Data loaded (3000000 packets).
+[DBG] m=4 insert done, starting query (194874 flows)
+[DBG] m=4 query done, ele_flow_num=1949
+[DBG] A: fclose
+[DBG] B: averaging
+[DBG] C: sigma loop
+[DBG] D: sigma sqrt
+[DBG] E: skipping stats_borrow_flags
+[DBG] F: printf throughput
+[DBG] G: done
+Finished Theta=7, Algorithm=Tailored
+
+>>> Running Experiment: Theta=7, Algorithm=SSVS (ID=15)
+Running Sketch ID: 15 with memory: 200KB, Theta: 7
+Successfully opened data file.
+Loop 0: Data loaded (3000000 packets).
+[DBG] m=0 insert done, starting query (194874 flows)
+[DBG] m=0 query done, ele_flow_num=1949
+Loop 1: Data loaded (3000000 packets).
+[DBG] m=1 insert done, starting query (194874 flows)
+[DBG] m=1 query done, ele_flow_num=1949
+Loop 2: Data loaded (3000000 packets).
+[DBG] m=2 insert done, starting query (194874 flows)
+[DBG] m=2 query done, ele_flow_num=1949
+Loop 3: Data loaded (3000000 packets).
+[DBG] m=3 insert done, starting query (194874 flows)
+[DBG] m=3 query done, ele_flow_num=1949
+Loop 4: Data loaded (3000000 packets).
+[DBG] m=4 insert done, starting query (194874 flows)
+[DBG] m=4 query done, ele_flow_num=1949
+[DBG] A: fclose
+[DBG] B: averaging
+[DBG] C: sigma loop
+[DBG] D: sigma sqrt
+[DBG] E: skipping stats_borrow_flags
+[DBG] F: printf throughput
+[DBG] G: done
+Finished Theta=7, Algorithm=SSVS
+
+>>> Running Experiment: Theta=9, Algorithm=BORROW (ID=8)
+Running Sketch ID: 8 with memory: 200KB, Theta: 9
+Successfully opened data file.
+Loop 0: Data loaded (3000000 packets).
+[DBG] m=0 insert done, starting query (194874 flows)
+[DBG] m=0 query done, ele_flow_num=1949
+Loop 1: Data loaded (3000000 packets).
+[DBG] m=1 insert done, starting query (194874 flows)
+[DBG] m=1 query done, ele_flow_num=1949
+Loop 2: Data loaded (3000000 packets).
+[DBG] m=2 insert done, starting query (194874 flows)
+[DBG] m=2 query done, ele_flow_num=1949
+Loop 3: Data loaded (3000000 packets).
+[DBG] m=3 insert done, starting query (194874 flows)
+[DBG] m=3 query done, ele_flow_num=1949
+Loop 4: Data loaded (3000000 packets).
+[DBG] m=4 insert done, starting query (194874 flows)
+[DBG] m=4 query done, ele_flow_num=1949
+[DBG] A: fclose
+[DBG] B: averaging
+[DBG] C: sigma loop
+[DBG] D: sigma sqrt
+[DBG] E: skipping stats_borrow_flags
+[DBG] F: printf throughput
+[DBG] G: done
+Finished Theta=9, Algorithm=BORROW
+
+>>> Running Experiment: Theta=9, Algorithm=Pyramid (ID=10)
+Running Sketch ID: 10 with memory: 200KB, Theta: 9
+Successfully opened data file.
+Loop 0: Data loaded (3000000 packets).
+[DBG] m=0 insert done, starting query (194874 flows)
+[DBG] m=0 query done, ele_flow_num=1949
+Loop 1: Data loaded (3000000 packets).
+[DBG] m=1 insert done, starting query (194874 flows)
+[DBG] m=1 query done, ele_flow_num=1949
+Loop 2: Data loaded (3000000 packets).
+[DBG] m=2 insert done, starting query (194874 flows)
+[DBG] m=2 query done, ele_flow_num=1949
+Loop 3: Data loaded (3000000 packets).
+[DBG] m=3 insert done, starting query (194874 flows)
+[DBG] m=3 query done, ele_flow_num=1949
+Loop 4: Data loaded (3000000 packets).
+[DBG] m=4 insert done, starting query (194874 flows)
+[DBG] m=4 query done, ele_flow_num=1949
+[DBG] A: fclose
+[DBG] B: averaging
+[DBG] C: sigma loop
+[DBG] D: sigma sqrt
+[DBG] E: skipping stats_borrow_flags
+[DBG] F: printf throughput
+[DBG] G: done
+Finished Theta=9, Algorithm=Pyramid
+
+>>> Running Experiment: Theta=9, Algorithm=SEAD (ID=11)
+Running Sketch ID: 11 with memory: 200KB, Theta: 9
+Successfully opened data file.
+Loop 0: Data loaded (3000000 packets).
+[DBG] m=0 insert done, starting query (194874 flows)
+[DBG] m=0 query done, ele_flow_num=1949
+Loop 1: Data loaded (3000000 packets).
+[DBG] m=1 insert done, starting query (194874 flows)
+[DBG] m=1 query done, ele_flow_num=1949
+Loop 2: Data loaded (3000000 packets).
+[DBG] m=2 insert done, starting query (194874 flows)
+[DBG] m=2 query done, ele_flow_num=1949
+Loop 3: Data loaded (3000000 packets).
+[DBG] m=3 insert done, starting query (194874 flows)
+[DBG] m=3 query done, ele_flow_num=1949
+Loop 4: Data loaded (3000000 packets).
+[DBG] m=4 insert done, starting query (194874 flows)
+[DBG] m=4 query done, ele_flow_num=1949
+[DBG] A: fclose
+[DBG] B: averaging
+[DBG] C: sigma loop
+[DBG] D: sigma sqrt
+[DBG] E: skipping stats_borrow_flags
+[DBG] F: printf throughput
+[DBG] G: done
+Finished Theta=9, Algorithm=SEAD
+
+>>> Running Experiment: Theta=9, Algorithm=Tailored (ID=14)
+Running Sketch ID: 14 with memory: 200KB, Theta: 9
+Successfully opened data file.
+Loop 0: Data loaded (3000000 packets).
+[DBG] m=0 insert done, starting query (194874 flows)
+[DBG] m=0 query done, ele_flow_num=1949
+Loop 1: Data loaded (3000000 packets).
+[DBG] m=1 insert done, starting query (194874 flows)
+[DBG] m=1 query done, ele_flow_num=1949
+Loop 2: Data loaded (3000000 packets).
+[DBG] m=2 insert done, starting query (194874 flows)
+[DBG] m=2 query done, ele_flow_num=1949
+Loop 3: Data loaded (3000000 packets).
+[DBG] m=3 insert done, starting query (194874 flows)
+[DBG] m=3 query done, ele_flow_num=1949
+Loop 4: Data loaded (3000000 packets).
+[DBG] m=4 insert done, starting query (194874 flows)
+[DBG] m=4 query done, ele_flow_num=1949
+[DBG] A: fclose
+[DBG] B: averaging
+[DBG] C: sigma loop
+[DBG] D: sigma sqrt
+[DBG] E: skipping stats_borrow_flags
+[DBG] F: printf throughput
+[DBG] G: done
+Finished Theta=9, Algorithm=Tailored
+
+>>> Running Experiment: Theta=9, Algorithm=SSVS (ID=15)
+Running Sketch ID: 15 with memory: 200KB, Theta: 9
+Successfully opened data file.
+Loop 0: Data loaded (3000000 packets).
+[DBG] m=0 insert done, starting query (194874 flows)
+[DBG] m=0 query done, ele_flow_num=1949
+Loop 1: Data loaded (3000000 packets).
+[DBG] m=1 insert done, starting query (194874 flows)
+[DBG] m=1 query done, ele_flow_num=1949
+Loop 2: Data loaded (3000000 packets).
+[DBG] m=2 insert done, starting query (194874 flows)
+[DBG] m=2 query done, ele_flow_num=1949
+Loop 3: Data loaded (3000000 packets).
+[DBG] m=3 insert done, starting query (194874 flows)
+[DBG] m=3 query done, ele_flow_num=1949
+Loop 4: Data loaded (3000000 packets).
+[DBG] m=4 insert done, starting query (194874 flows)
+[DBG] m=4 query done, ele_flow_num=1949
+[DBG] A: fclose
+[DBG] B: averaging
+[DBG] C: sigma loop
+[DBG] D: sigma sqrt
+[DBG] E: skipping stats_borrow_flags
+[DBG] F: printf throughput
+[DBG] G: done
+Finished Theta=9, Algorithm=SSVS
+
+Experiment complete. Results saved to theta_experiment_results.txt
+Throughput: Insert 6.73 Mpps, Query 80.15 Mpps
+Throughput: Insert 33.25 Mpps, Query 135.69 Mpps
+Throughput: Insert 11.09 Mpps, Query 208.30 Mpps
+Throughput: Insert 81.73 Mpps, Query 269.59 Mpps
+Throughput: Insert 15.53 Mpps, Query 145.23 Mpps
+Throughput: Insert 6.79 Mpps, Query 78.43 Mpps
+Throughput: Insert 33.26 Mpps, Query 132.38 Mpps
+Throughput: Insert 11.03 Mpps, Query 216.44 Mpps
+Throughput: Insert 80.63 Mpps, Query 274.36 Mpps
+Throughput: Insert 15.46 Mpps, Query 146.91 Mpps
+Throughput: Insert 6.77 Mpps, Query 79.78 Mpps
+Throughput: Insert 33.46 Mpps, Query 135.87 Mpps
+Throughput: Insert 11.12 Mpps, Query 217.63 Mpps
+Throughput: Insert 80.16 Mpps, Query 275.09 Mpps
+Throughput: Insert 15.45 Mpps, Query 141.88 Mpps
+Throughput: Insert 6.84 Mpps, Query 78.96 Mpps
+Throughput: Insert 33.58 Mpps, Query 134.65 Mpps
+Throughput: Insert 10.84 Mpps, Query 220.66 Mpps
+Throughput: Insert 81.74 Mpps, Query 268.33 Mpps
+Throughput: Insert 15.49 Mpps, Query 148.05 Mpps

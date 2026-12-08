@@ -1,0 +1,63 @@
+Pure Heavy Flow Denoise Experiment Results
+=============================================
+
+Experimental Parameters:
+  Memory: 200 KB, Arrays: 4
+  Number of Packets: 5000000
+
+Original Borrow Results:
+  Top-10 ARE: 0.550036
+  Top-50 ARE: 0.337561
+  Top-100 ARE: 0.222136
+
+Borrow with Denoise Results (Heavy Flow Only):
+  Theta = 2:
+    Top-10 ARE: 0.541883 (Improvement: 1.4823%)
+    Top-50 ARE: 0.311842 (Improvement: 7.61906%)
+    Top-100 ARE: 0.212715 (Improvement: 4.24106%)
+  Theta = 2.5:
+    Top-10 ARE: 0.537939 (Improvement: 2.1994%)
+    Top-50 ARE: 0.312423 (Improvement: 7.44681%)
+    Top-100 ARE: 0.217587 (Improvement: 2.04763%)
+  Theta = 3:
+    Top-10 ARE: 0.55528 (Improvement: -0.953393%)
+    Top-50 ARE: 0.312029 (Improvement: 7.56371%)
+    Top-100 ARE: 0.207722 (Improvement: 6.48863%)
+  Theta = 3.5:
+    Top-10 ARE: 0.541301 (Improvement: 1.58805%)
+    Top-50 ARE: 0.292795 (Improvement: 13.2616%)
+    Top-100 ARE: 0.201796 (Improvement: 9.15646%)
+  Theta = 4:
+    Top-10 ARE: 0.521185 (Improvement: 5.24529%)
+    Top-50 ARE: 0.294047 (Improvement: 12.8908%)
+    Top-100 ARE: 0.199278 (Improvement: 10.2901%)
+  Theta = 4.5:
+    Top-10 ARE: 0.513504 (Improvement: 6.6418%)
+    Top-50 ARE: 0.308523 (Improvement: 8.60221%)
+    Top-100 ARE: 0.20768 (Improvement: 6.5075%)
+  Theta = 5:
+    Top-10 ARE: 0.56815 (Improvement: -3.29329%)
+    Top-50 ARE: 0.306544 (Improvement: 9.18846%)
+    Top-100 ARE: 0.209754 (Improvement: 5.57409%)
+  Theta = 5.5:
+    Top-10 ARE: 0.504954 (Improvement: 8.19622%)
+    Top-50 ARE: 0.303237 (Improvement: 10.1683%)
+    Top-100 ARE: 0.205412 (Improvement: 7.52866%)
+  Theta = 6:
+    Top-10 ARE: 0.565897 (Improvement: -2.88368%)
+    Top-50 ARE: 0.306443 (Improvement: 9.21825%)
+    Top-100 ARE: 0.205193 (Improvement: 7.62718%)
+  Theta = 7:
+    Top-10 ARE: 0.535906 (Improvement: 2.56902%)
+    Top-50 ARE: 0.305024 (Improvement: 9.63869%)
+    Top-100 ARE: 0.205031 (Improvement: 7.70002%)
+  Theta = 8:
+    Top-10 ARE: 0.577893 (Improvement: -5.06459%)
+    Top-50 ARE: 0.329466 (Improvement: 2.39794%)
+    Top-100 ARE: 0.220698 (Improvement: 0.647071%)
+
+Experiment Summary:
+  Best Theta (Top-10): 5.5
+  Maximum Top-10 Improvement: 8.20%
+
+Experiment complete!

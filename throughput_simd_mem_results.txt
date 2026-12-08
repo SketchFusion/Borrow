@@ -1,0 +1,13 @@
+# Borrow insert throughput on CM framework: full non-SIMD ladder vs SIMD vs SIMD-fast
+# Dataset: caida18.dat, packets=3000000, arr=4, best-of-7 runs, unit=Mpps
+# notech   = borrow_insert_notech (own counter only, saturate on overflow)
+# idle     = borrow_insert_idle (+ single-level idle-bits borrowing)
+# both     = borrow_insert (idle-bits + deep again_borrow, pre-SIMD baseline)
+# SIMD     = borrow_insert_simd (table-lookup fast path)
+# SIMD-fast= borrow_insert_simd_fast (drops research bookkeeping + branchless wrap)
+Mem(KB)	Notech	Idle	Both	SIMD	SIMD_fast	fast_vs_both(%)	fast_vs_simd(%)
+200	17.259	12.625	7.368	8.274	10.684	45.00	29.13
+400	16.889	13.716	8.115	9.659	11.501	41.72	19.07
+600	15.658	13.840	8.866	9.861	11.326	27.75	14.86
+800	16.456	13.979	8.297	10.059	11.370	37.04	13.04
+1000	14.210	13.600	8.651	9.711	10.666	23.29	9.83
